@@ -79,3 +79,31 @@ Several more modules ship with Gemini, and are available as
 
 For more information about these modules, see below. In general, each module adds some combination
 of menu items, tool window, document types and services.
+
+## What projects use Gemini?
+
+I've used Gemini on several of my own projects:
+
+* [Meshellator](http://github.com/tgjones/meshellator)
+* [Rasterizr](http://github.com/tgjones/rasterizr)
+* [SlimShader](http://github.com/tgjones/slimshader)
+* coming soon...
+
+## Development dependencies
+
+To build the XNA module and demo on your own machine, you'll need to install
+[XNA 4.0 Game Studio](http://www.microsoft.com/en-us/download/details.aspx?id=23714).
+
+## Acknowledgements
+
+* Many of the original ideas, and much of the early code came from [Rob Eisenberg](http://www.bluespire.com/), 
+  creator of the [Caliburn Micro](http://caliburnmicro.codeplex.com/) framework. I have extended and modified 
+  his code to integrate better with AvalonDock 2.0, which natively supports MVVM-style binding.
+* I used the VS2010 theme from [Edi](http://edi.codeplex.com/).
+
+Gemini is not the only WPF framework for building IDE-like applications. Here are some others:
+
+* [SoapBox Core](http://soapboxautomation.com/products/soapbox-core-2/) - source [here](http://svn.soapboxcore.com/svn/),
+  but I think this project might be dead.
+* [Wide](https://github.com/chandramouleswaran/Wide/) - looks promising, and has a 
+  [CodeProject article](http://www.codeproject.com/Articles/551885/How-to-create-a-VS-2012-like-application-Wide-IDE).
