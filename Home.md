@@ -47,3 +47,35 @@ public class Module : ModuleBase
 	}
 }
 ```
+
+
+## What modules are built-in?
+
+Gemini itself is built out of seven core modules:
+
+* MainWindow
+* Shell
+* MainMenu
+* StatusBar
+* ToolBars
+* Toolbox
+* UndoRedo
+
+Several more modules ship with Gemini, and are available as 
+[NuGet packages](http://nuget.org/packages?q=Gemini.Modules) as described above:
+
+* CodeCompiler
+* CodeEditor
+* ErrorList
+* GraphEditor
+* Inspector
+* Inspector.MonoGame
+* Inspector.Xna
+* MonoGame
+* Output
+* PropertyGrid
+* SharpDX
+* Xna
+
+For more information about these modules, see below. In general, each module adds some combination
+of menu items, tool window, document types and services.
