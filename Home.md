@@ -14,3 +14,36 @@ Gemini ships with two themes: a Light theme and a Blue theme. There is also an i
 ![Screenshot - Light theme](https://raw.github.com/tgjones/gemini/master/doc/gemini-everything-light.png)
 
 ![Screenshot - Blue theme](https://raw.github.com/tgjones/gemini/master/doc/gemini-everything-blue.png)
+
+## What does it do?
+
+Gemini allows you to build your WPF application by composing separate modules. This provides a nice
+way of separating out the code for each part of your application. For example, here is a very simple
+module:
+
+```csharp
+[Export(typeof(IModule))]
+public class Module : ModuleBase
+{
+	[Import]
+	private IPropertyGrid _propertyGrid;
+
+    public override IEnumerable<Type> DefaultTools
+    {
+        get { yield return typeof(IInspectorTool); }
+    }
+
+	public override void Initialize()
+	{
+		var homeViewModel = IoC.Get<HomeViewModel>();
+		Shell.OpenDocument(homeViewModel);
+
+		_propertyGrid.SelectedObject = homeViewModel;
+	}
+
+	private IEnumerable<IResult> OpenHome()
+	{
+		yield return Show.Document<HomeViewModel>();
+	}
+}
+```
