@@ -3,7 +3,7 @@ If you are creating a new WPF application, follow these steps:
 * Install the [Gemini](http://nuget.org/packages/GeminiWpf/) NuGet package.
 * Delete `MainWindow.xaml` - you don't need it.
 * Open `App.xaml` and delete the `StartupUri="MainWindow.xaml"` attribute.
-* Add `xmlns:gemini="http://schemas.timjones.tw/gemini"` to `App.xaml`.
+* Add `xmlns:gemini="http://schemas.timjones.io/gemini"` to `App.xaml`.
 * Add `<gemini:AppBootstrapper x:Key="bootstrapper" />` to a `ResourceDictionary` within `<Application.Resources>`.
 
 So the whole `App.xaml` should look something like this:
@@ -12,7 +12,7 @@ So the whole `App.xaml` should look something like this:
 <Application x:Class="Gemini.Demo.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" 
-             xmlns:gemini="http://schemas.timjones.tw/gemini">
+             xmlns:gemini="http://schemas.timjones.io/gemini">
     <Application.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
